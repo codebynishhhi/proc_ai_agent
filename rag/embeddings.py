@@ -24,7 +24,6 @@ def get_embedding(text:str) -> list[float]:
     """
 
     embeddings = _model.encode(text, convert_to_tensor = False)
-    print("Embedding list", embeddings.tolist())
     return embeddings.tolist()
 
 def get_embeddings_batch(text : list[str]) -> list[list[float]] :
