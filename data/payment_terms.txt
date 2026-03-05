@@ -1,0 +1,66 @@
+ACME CORPORATION — PAYMENT TERMS AND CONDITIONS POLICY
+Version 3.1 | Effective: January 1, 2024 | Document ID: FIN-PAY-005
+Department: Finance — Treasury and Accounts Payable
+All payments: treasury@acmecorp.com | Finance Helpdesk Ext: 4460
+============================================================
+
+1. OVERVIEW
+
+Defines ACME's standard and special payment terms for all vendor transactions. Covers standard terms by vendor category, advance payment conditions, payment modes, fraud prevention, and late payment consequences. All vendor contracts must reference this policy unless specific terms are negotiated.
+
+MSME PRIORITY: All payments to MSME-registered vendors are prioritized and processed within 15 days regardless of invoice value, as per MSMED Act 2006.
+
+2. STANDARD PAYMENT TERMS BY VENDOR CATEGORY
+
+Large Enterprise (turnover above INR 250 Cr): Net 45 days. Early pay: 1.5% for Net 15. No rush option.
+Mid-size (turnover INR 10-250 Cr): Net 30 days. Early pay: 2% for Net 10. Rush: VP Finance approval.
+Small Business / MSME (turnover below INR 10 Cr): Net 15 days (statutory). No early pay discount required.
+International Vendor (foreign entity): Net 45 days. Early pay per contract. FEMA compliance required.
+Freelancer / Consultant: Net 15 days post work sign-off. TDS deduction mandatory.
+Government / PSU: Per tender terms. Statutory terms apply.
+Startup (below 2 years old): Net 20 days. Early pay: 2% for Net 7. Rush: Finance Controller approval.
+
+3. ADVANCE PAYMENT POLICY
+
+Up to 10%: Director of Procurement approval. No bank guarantee. Reconciliation within 3 months. Permitted: New vendors, small pilots.
+11% to 20%: VP Procurement approval. Bank guarantee of equivalent value required. Reconciliation within 6 months. Permitted: Imported goods, custom manufacturing.
+21% to 30%: CFO approval. Bank guarantee of 110% of advance. Reconciliation within 6 months. Strategic projects only.
+Above 30%: CFO + CEO approval. Bank guarantee of 120% of advance. Reconciliation per contract milestone. Exceptional — Board awareness required.
+
+Advance payments PROHIBITED for vendors with: (a) outstanding disputed invoices, (b) active debit notes above INR 1,00,000, or (c) vendor on watchlist.
+
+4. PAYMENT MODES AND PROCESSING
+
+NEFT/RTGS: Standard domestic payments, no upper limit, min INR 10,000 for RTGS. Processed Tuesday and Friday batch.
+IMPS: Urgent domestic payments up to INR 2,00,000. Same day. Requires Finance Controller approval.
+Cheque (dual signatory): Parties without e-transfer capability. Weekly Wednesday run. Finance Controller approval above INR 1L.
+SWIFT Wire Transfer: All international payments. Within 2 business days of approval. FEMA documents for above USD 25,000.
+Virtual Payment Card: Low-value recurring purchases via approved channels, below INR 5,000 per transaction. Real-time. Pre-approved only.
+UPI/IMPS Instant: MSME emergency payments only, up to INR 5,00,000. Real-time. Finance Manager approval.
+
+5. LATE PAYMENT CONSEQUENCES
+
+MSME Vendor: Payment deadline 15 days. Late interest: 3x RBI bank rate per MSMED Act 2006. Reporting: CFO monthly + MCA MSME Form 1 half-yearly.
+Other domestic vendors: Per contract terms. Late interest: 1-1.5% per month as specified in contract.
+International vendors: Per contract terms. Late interest: LIBOR + 2% typically.
+
+6. PAYMENT FRAUD PREVENTION CONTROLS
+
+- Bank account change requests: Mandatory phone verification to registered number BEFORE ERP update. Never based on email alone.
+- No payment to accounts not in verified vendor master. Zero exceptions.
+- Urgent email-only payment requests (no PO, no GRN): Verbal verification by Procurement Manager required before any action.
+- Payments above INR 25,00,000: Four-eyes principle — two Finance team members must independently verify.
+- Vendor impersonation suspected: Freeze payment immediately. Notify Finance Controller + IT Security within 1 hour.
+- Automated notification to approving manager for all payment releases above INR 1,00,000.
+- Monthly vendor ledger reconciliation mandatory. Items above INR 1L outstanding over 60 days must be escalated to Finance Controller.
+
+7. PAYMENT HOLDS
+
+Active invoice dispute: Hold by AP Manager. Vendor notified in 5 days. Released by Finance Controller post-resolution.
+Breach of contract: Hold by Procurement Director. Vendor notified in 5 days. Released by Procurement Director + Legal.
+Quality rejection under investigation: Hold by Operations Director. Vendor notified in 3 days. Released by Quality Head sign-off.
+Outstanding unacknowledged debit note: Hold by Finance Controller. Released by Finance Controller.
+Regulatory/compliance flag: Hold by Legal/Compliance. Immediate notification. Released by General Counsel + CFO.
+Fraud investigation: Hold by CFO. Legal permissible notification. Released by CFO + Legal + Board if above INR 1 Cr.
+
+Contact: treasury@acmecorp.com | Finance Helpdesk Ext: 4460
