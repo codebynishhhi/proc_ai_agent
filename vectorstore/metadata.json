@@ -1,0 +1,379 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_0",
+      "source": "supplier_contracts.pdf",
+      "text": "ACME CORPORATION\n SUPPLIER CONTRACT MANAGEMENT POLICY\n Version 2.5 | Effective: February 1, 2024 | Department: Legal & Procurement\n Document ID: LEG-CON-004 | Governing Law: Indian Law | Arbitration: Mumbai Seat\n1. PURPOSE AND SCOPE\nThis policy governs the creation, negotiation, execution, storage, monitoring, renewal, and close-out of all\nsupplier contracts at ACME Corporation. A 'contract' includes any written agreement, purchase order with terms,\nmaster service agreement, statement of work, o"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_1",
+      "source": "supplier_contracts.pdf",
+      "text": "ms,\nmaster service agreement, statement of work, or letter of intent creating binding obligations. All departments must\nroute supplier contracts through the designated Legal and Procurement review process.\n■ IMPORTANT: No contract is legally binding on ACME until signed by an authorized signatory per the\nDelegation of Authority matrix. Verbal agreements, email confirmations, and unsigned drafts do not constitute\na valid contract.\n2. CONTRACT TYPES AND USE CASES\n Contract Type\n Use Case\n Duration"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_2",
+      "source": "supplier_contracts.pdf",
+      "text": "S AND USE CASES\n Contract Type\n Use Case\n Duration\n Typical\n Value\n Legal Review\n Required\nMaster Service Agreement\n(MSA)\nLong-term supplier relationship\nwith multiple engagements\n1–3 years\nAny\nAlways\nStatement of Work (SOW)\nSpecific project / engagement\nunder existing MSA\nPer project\nAny\nAbove INR 5L\nPurchase Order Contract\nOne-time purchase with\nstandard terms\nSingle\ntransaction\nAny\nAbove INR 5L\nAnnual Rate Contract (ARC)\nFixed pricing for recurring\nstandard items\n12 months\nAny\nAbove INR 10L\nB"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_3",
+      "source": "supplier_contracts.pdf",
+      "text": "rring\nstandard items\n12 months\nAny\nAbove INR 10L\nBlanket Purchase Order\n(BPO)\nPre-approved repeated\npurchases up to max value\n6–12\nmonths\nUp to cap\nAbove INR 5L\nProject-Based Contract\nFixed scope, milestone-based\ndelivery\nPer project\nAny\nAlways above INR\n5L\nNon-Disclosure Agreement\n(NDA)\nProtecting confidential\ninformation during evaluation\n1–3 years\nN/A\nAlways\n3. CONTRACT CREATION AND REVIEW PROCESS\n St\nep\n Activity\n Owner\n Timeline\n Gate Criteria\n1\nBusiness requirements defined: scope,\ntimelin"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_4",
+      "source": "supplier_contracts.pdf",
+      "text": "ia\n1\nBusiness requirements defined: scope,\ntimeline, budget, KPIs, data handling\nneeds\nRequesting Dept\nWeek 1\nSigned business case\n\nSt\nep\n Activity\n Owner\n Timeline\n Gate Criteria\n2\nLegal review of contract terms, liability,\nIP, data protection clauses\nLegal Team\nWeek 1-2\nLegal clearance memo\n3\nCommercial negotiation: pricing,\npayment terms, SLAs, penalties,\nwarranty\nProcurement\nWeek 2-3\nAgreed term sheet\n4\nRisk assessment for contracts above\nINR 50L: financial, supply, regulatory,\ndata\nRisk & C"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_5",
+      "source": "supplier_contracts.pdf",
+      "text": "50L: financial, supply, regulatory,\ndata\nRisk & Compliance\nWeek 3\nRisk scorecard\n5\nApproval per authority matrix. Digital\nsignatures accepted.\nPer authority level\nPer SLA\nSigned contract\n6\nExecuted contract uploaded to Contract\nManagement System (CMS) within 5\ndays\nContract Owner\nPost-signing\nCMS record created\n4. MANDATORY CONTRACT CLAUSES\nEvery ACME supplier contract must include the following clauses. Absence of any mandatory clause must be\napproved in writing by the General Counsel.\n   Sco"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_6",
+      "source": "supplier_contracts.pdf",
+      "text": "pproved in writing by the General Counsel.\n   Scope of work / deliverables definition with acceptance criteria\n   Pricing structure, invoicing schedule, and payment terms\n   Contract duration, commencement date, and renewal provisions\n   Service Level Agreements (SLAs) with measurement methodology and reporting frequency\n   Penalty and liquidated damages clauses tied to SLA breaches\n   Intellectual property ownership — work-for-hire provisions where applicable\n   Data protection and confi"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_7",
+      "source": "supplier_contracts.pdf",
+      "text": "ons where applicable\n   Data protection and confidentiality obligations (GDPR/PDPB compliant where required)\n   Termination rights — both for cause and for convenience (with notice period)\n   Dispute resolution: negotiation → mediation → arbitration (Mumbai seat, Indian law)\n   Governing law clause (Indian law for domestic; negotiated for international)\n   Force majeure provisions with notification timelines\n   Anti-bribery and anti-corruption compliance declaration\n   Audit rights for AC"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_8",
+      "source": "supplier_contracts.pdf",
+      "text": "ion compliance declaration\n   Audit rights for ACME with minimum 15 days notice\n   Insurance requirements — minimum coverage thresholds specified\n   Change management process for scope or pricing modifications\n5. CONTRACT PERFORMANCE MONITORING\n Contract Tier\n Annual Spend\n Review Frequency\n Contract Owner\n Escalation Path\nStrategic\nAbove INR 1 crore\nMonthly KPI + Quarterly QBR\nSenior Director / VP\nCPO -> CEO\nKey\nINR 25L – 1 crore\nQuarterly KPI review\nDirector / Sr. Manager\nDirector of Procur"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_9",
+      "source": "supplier_contracts.pdf",
+      "text": "I review\nDirector / Sr. Manager\nDirector of Procurement ->\nCPO\n\nContract Tier\n Annual Spend\n Review Frequency\n Contract Owner\n Escalation Path\nStandard\nINR 5L – 25L\nSemi-annual review\nManager\nProcurement Manager ->\nDirector\nTransactional\nBelow INR 5L\nAnnual review\nAP / Procurement Exec\nProcurement Manager\n6. CONTRACT RENEWALS AND AMENDMENTS\n Scenario\n Notice Required\n Approval Level\n Key Consideration\nStandard renewal — same\nterms\n90 days before\nexpiry\nSame as original\nRe-run competitive bid if"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_10",
+      "source": "supplier_contracts.pdf",
+      "text": "expiry\nSame as original\nRe-run competitive bid if >3\nyears old\nRenewal with price revision\n<=5%\n90 days before\nexpiry\nSame as original\nMarket benchmarking\nrequired\nRenewal with price revision\n>5%\n90 days before\nexpiry\nCFO approval always\nFull commercial renegotiation\nScope amendment <=20% of\nvalue\nAs required\nSame as original\nAmendment letter sufficient\nScope amendment >20% of\nvalue\nAs required\nNew contract required\nNew RFP may be required\nEarly termination for\nconvenience\n30–90 days per\ncontrac"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_11",
+      "source": "supplier_contracts.pdf",
+      "text": "termination for\nconvenience\n30–90 days per\ncontract\nVP + Legal\nTermination payment may\napply\n7. CONTRACT STORAGE AND RECORD RETENTION\nAll executed contracts must be uploaded to the Contract Management System (CMS) within 5\nbusiness days of execution. Original wet-ink signed copies are stored in the Legal department's\nfireproof secure vault. CMS access is role-based — only authorized personnel may view sensitive\ncommercial terms.\nRetention periods: Active contracts — duration of contract + 7 year"
+    },
+    {
+      "chunk_id": "supplier_contracts.pdf_chunk_12",
+      "source": "supplier_contracts.pdf",
+      "text": ": Active contracts — duration of contract + 7 years. Expired contracts — 7 years from expiry\ndate. NDAs — duration + 5 years. Contracts involving personal data — per PDPB requirements, whichever is\nlonger.\n ACME Supplier Contracts Policy v2.5 | contracts@acmecorp.com | Legal Ext: 4480 | STRICTLY CONFIDENTIAL"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_0",
+      "source": "payment_terms.pdf",
+      "text": "ACME CORPORATION\n PAYMENT TERMS AND CONDITIONS POLICY\n Version 3.1 | Effective: January 1, 2024 | Department: Finance — Treasury & AP\n Document ID: FIN-PAY-005 | Applies To: All Vendor Payments | Currency: INR unless noted\n1. OVERVIEW\nThis document defines ACME Corporation's standard and special payment terms for all vendor transactions. It\ncovers standard terms by vendor category, special arrangements, advance payment conditions, payment modes,\nfraud prevention controls, and late payment conseq"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_1",
+      "source": "payment_terms.pdf",
+      "text": "fraud prevention controls, and late payment consequences. All vendor contracts must reference this policy for\npayment terms unless specific contract terms are negotiated and approved.\nMSME Priority: ACME Corporation is committed to supporting the MSME ecosystem. All payments\nto MSME-registered vendors are prioritized in the payment run and processed within 15 days\nregardless of invoice value, as per the MSMED Act 2006.\n2. STANDARD PAYMENT TERMS BY VENDOR CATEGORY\n Vendor Category\n Criteria\n Stan"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_2",
+      "source": "payment_terms.pdf",
+      "text": "Y VENDOR CATEGORY\n Vendor Category\n Criteria\n Standard Terms\n Early Pay Discount\n Rush Payment\n Option\nLarge Enterprise\nTurnover > INR 250 Cr\nNet 45 days\n1.5% for Net 15\nNot available\nMid-size Company\nTurnover INR 10–250 Cr\nNet 30 days\n2% for Net 10\nVP Finance\napproval\nSmall Business /\nMSME\nTurnover < INR 10 Cr\nNet 15 days\n(statutory)\nNot required\nStandard\nprocessing\nInternational Vendor\nForeign entity\nNet 45 days\nPer contract\nTreasury approval\nFreelancer /\nConsultant\nIndividual / sole prop\nNet"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_3",
+      "source": "payment_terms.pdf",
+      "text": "reelancer /\nConsultant\nIndividual / sole prop\nNet 15 days post\nsign-off\nNot applicable\nNot available\nGovernment / PSU\nGovernment entity\nPer tender terms\nNot applicable\nPer statutory terms\nStartup (< 2 years old)\nEarly stage company\nNet 20 days\n2% for Net 7\nFinance Controller\napproval\n3. ADVANCE PAYMENT POLICY\nAdvance payments are exceptional arrangements requiring special business justification. They carry financial risk\nand must be controlled carefully.\n Advance %\n Approval Required\n Bank Guara"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_4",
+      "source": "payment_terms.pdf",
+      "text": "refully.\n Advance %\n Approval Required\n Bank Guarantee Required\n Reconciliation\n Deadline\n Permitted For\nUp to 10%\nDirector of Procurement\nNot required\n3 months\nNew vendors — small\npilots\n\nAdvance %\n Approval Required\n Bank Guarantee Required\n Reconciliation\n Deadline\n Permitted For\n11% – 20%\nVP Procurement\nRequired — equivalent\nvalue\n6 months\nImported goods, custom\nmanufacturing\n21% – 30%\nCFO\nRequired — 110% of\nadvance\n6 months\nStrategic projects only\nAbove 30%\nCFO + CEO approval\nRequired — 120"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_5",
+      "source": "payment_terms.pdf",
+      "text": "s only\nAbove 30%\nCFO + CEO approval\nRequired — 120% of\nadvance\nPer contract milestone\nExceptional — Board\nawareness\n■ IMPORTANT: Advance payments are strictly prohibited for vendors who have: (a) outstanding disputed\ninvoices, (b) active debit notes above INR 1,00,000, or (c) been placed on vendor watchlist.\n4. PAYMENT MODES AND PROCESSING SCHEDULE\n Payment Mode\n Use Case\n Value Limit\n Processing Day\nApproval for\n Exceptions\nNEFT / RTGS\nStandard domestic\npayments\nNo upper limit;\nmin INR 10,000\nf"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_6",
+      "source": "payment_terms.pdf",
+      "text": "domestic\npayments\nNo upper limit;\nmin INR 10,000\nfor RTGS\nTuesday & Friday\nbatch\nNot\napplicable\nIMPS\nUrgent domestic payments\nUp to INR\n2,00,000\nSame day on\nrequest\nFinance\nController\nCheque (dual\nsignatory)\nParties without e-transfer\ncapability\nAny\nWeekly\nWednesday run\nFinance\nController\nSWIFT Wire Transfer\nAll international vendor\npayments\nNo limit; FEMA\ndocs for >USD\n25,000\nWithin 2 business\ndays of approval\nTreasury\nHead\nVirtual Payment Card\nLow-value recurring\npurchases via approved\nchannel"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_7",
+      "source": "payment_terms.pdf",
+      "text": "Low-value recurring\npurchases via approved\nchannels\nBelow INR 5,000\nper transaction\nReal-time\nPre-approved\nonly\nUPI / IMPS Instant\nMSME emergency\npayments only\nUp to INR\n5,00,000\nReal-time\nFinance\nManager\n5. LATE PAYMENT CONSEQUENCES\n Vendor Type\n Payment Deadline\n Interest Rate on Late\n Payment\nReporting Obligation\nMSME Vendor\n15 days from invoice\napproval\n3x RBI bank rate per MSMED\nAct 2006\nCFO monthly report;\nMCA MSME Form 1\nhalf-yearly\nOther domestic\nvendors\nPer contract terms\nAs specified i"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_8",
+      "source": "payment_terms.pdf",
+      "text": "domestic\nvendors\nPer contract terms\nAs specified in contract —\ntypically 1–1.5% per month\nFinance Controller\nmonthly\nInternational vendors\nPer contract terms\nPer contract — typically LIBOR\n+ 2%\nTreasury quarterly\nreport\n\n6. PAYMENT FRAUD PREVENTION CONTROLS\nPayment fraud — including vendor impersonation and business email compromise — is an increasing risk.\nACME's controls are mandatory and non-negotiable:\n   Bank account change requests from vendors: mandatory phone verification to registered"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_9",
+      "source": "payment_terms.pdf",
+      "text": "ndors: mandatory phone verification to registered number BEFORE\nERP update. Never process based on email alone.\n   No payment to bank accounts not registered and verified in the vendor master. Zero exceptions.\n   Urgent payment requests received by email only (no PO, no GRN) must be verbally verified by\nProcurement Manager before any processing action.\n   Payments above INR 25,00,000: four-eyes principle — two Finance team members must independently\nverify before release.\n   Vendor impersona"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_10",
+      "source": "payment_terms.pdf",
+      "text": "dently\nverify before release.\n   Vendor impersonation suspicion: immediately freeze the payment, notify Finance Controller and IT Security\nwithin 1 hour.\n   All payment releases above INR 1,00,000 generate an automated system notification to the approving\nmanager.\n   Monthly vendor ledger reconciliation is mandatory. Unreconciled items above INR 1L outstanding > 60\ndays must be escalated.\n7. PAYMENT HOLDS — CONDITIONS AND PROCESS\n Condition\n Hold Authority\n Vendor Notification\n SLA\n Release A"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_11",
+      "source": "payment_terms.pdf",
+      "text": "old Authority\n Vendor Notification\n SLA\n Release Authority\nActive invoice dispute\nAP Manager\n5 business days\nFinance Controller\npost-resolution\nBreach of contract terms\nProcurement Director\n5 business days\nProcurement Director +\nLegal\nQuality rejection under\ninvestigation\nOperations Director\n3 business days\nQuality Head sign-off\nOutstanding unacknowledged\ndebit note\nFinance Controller\n5 business days\nFinance Controller\nRegulatory / compliance flag\nLegal / Compliance\nImmediate\nGeneral Counsel + C"
+    },
+    {
+      "chunk_id": "payment_terms.pdf_chunk_12",
+      "source": "payment_terms.pdf",
+      "text": "g\nLegal / Compliance\nImmediate\nGeneral Counsel + CFO\nFraud investigation active\nCFO\nAs legally permissible\nCFO + Legal + Board if\n>INR 1Cr\n ACME Payment Terms Policy v3.1 | treasury@acmecorp.com | Finance Helpdesk Ext: 4460 | CONFIDENTIAL — INTERNAL USE\n ONLY"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_0",
+      "source": "procurement_policy.pdf",
+      "text": "ACME CORPORATION\n PROCUREMENT POLICY DOCUMENT\n Version 3.2 | Effective: January 1, 2024 | Approved by: Chief Procurement Officer\n Document ID: PROC-POL-001 | Classification: Internal | Next Review: January 2025\n1. PURPOSE AND SCOPE\nThis Procurement Policy establishes the comprehensive framework for acquiring goods and services across all\nACME Corporation entities. It is binding on all employees, contractors, departments, and subsidiaries involved in\nany purchasing activity, regardless of value."
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_1",
+      "source": "procurement_policy.pdf",
+      "text": "in\nany purchasing activity, regardless of value. The policy ensures transparency, cost efficiency, regulatory\ncompliance, and ethical conduct throughout the procurement lifecycle.\nThis policy supersedes all previous procurement guidelines. In case of conflict with departmental\nSOPs, this policy takes precedence. Exceptions require written approval from the Chief\nProcurement Officer.\n2. PROCUREMENT AUTHORITY LEVELS\nAll purchase requests must receive appropriate approval before a Purchase Order i"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_2",
+      "source": "procurement_policy.pdf",
+      "text": "ive appropriate approval before a Purchase Order is raised. Approvals are based\non the total transaction value inclusive of all taxes and charges. No individual may approve their own purchase\nrequests.\n Authority Level\n Approver\n Transaction Limit\n Turnaround SLA\nLevel 1\nDepartment Manager\nUp to INR 50,000\n1 Business Day\nLevel 2\nSenior Manager / Director\nINR 50,001 – 2,00,000\n2 Business Days\nLevel 3\nVP / Business Unit Head\nINR 2,00,001 – 10,00,000\n3 Business Days\nLevel 4\nChief Financial Officer"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_3",
+      "source": "procurement_policy.pdf",
+      "text": "0\n3 Business Days\nLevel 4\nChief Financial Officer\nINR 10,00,001 – 50,00,000\n5 Business Days\nLevel 5\nCEO + Board Approval\nAbove INR 50,00,000\n7 Business Days\n■ IMPORTANT: Delegation of approval authority beyond one level is strictly prohibited. Violations will trigger\nan immediate internal audit.\n3. COMPETITIVE BIDDING REQUIREMENTS\nCompetitive bidding ensures ACME receives best-value pricing and prevents favoritism. The following thresholds\nare mandatory and non-negotiable:\n Purchase Value\n Biddi"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_4",
+      "source": "procurement_policy.pdf",
+      "text": "ndatory and non-negotiable:\n Purchase Value\n Bidding Requirement\n Process Owner\nBelow INR 50,000\nSingle quote with documented justification\nDepartment Head\nINR 50,000 – 5,00,000\nMinimum 3 competitive quotes (sealed)\nProcurement Executive\n\nPurchase Value\n Bidding Requirement\n Process Owner\nAbove INR 5,00,000\nFormal RFP process mandatory\nSenior Procurement\nManager\nAny value – sole source\nSole-source justification memo required\nDirector of Procurement\n3.1 Bid Opening Process\n   All sealed bids mus"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_5",
+      "source": "procurement_policy.pdf",
+      "text": "nt\n3.1 Bid Opening Process\n   All sealed bids must be opened in the presence of minimum two authorized representatives from\nProcurement and Finance.\n   Bid opening must be documented via Form BID-04 and signed by all attendees.\n   Late bids are not accepted under any circumstances, regardless of value or justification.\n   Bid evaluation criteria must be defined before the RFP is issued and cannot be changed post-submission.\n4. EMERGENCY PURCHASES\nDefinition: Emergency purchases are unplanned"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_6",
+      "source": "procurement_policy.pdf",
+      "text": "ASES\nDefinition: Emergency purchases are unplanned acquisitions required to prevent operational disruption,\nsafety hazards, or regulatory non-compliance where standard bidding timelines cannot be followed.\n Emergency Value\n Approval Required\n Post-Purchase Action\n Form\nRequired\nUp to INR 50,000\nDepartment Head\nReport within 24 hours\nEP-07 Part A\nINR 50,001 – 1,00,000\nDirector of Operations\nReview within 3 days\nEP-07 Part B\nAbove INR 1,00,000\nVP + CFO approval\nFormal review within 5 days\nEP-07 Pa"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_7",
+      "source": "procurement_policy.pdf",
+      "text": "CFO approval\nFormal review within 5 days\nEP-07 Part C\n■ IMPORTANT: Three or more emergency purchases from the same category within a quarter will\nautomatically trigger a procurement process audit.\n5. PREFERRED VENDOR PROGRAM\nACME maintains a curated list of pre-approved preferred vendors for standard procurement categories. Using\npreferred vendors is mandatory unless a written waiver is approved by the Director of Procurement.\n Category\n Review Frequency\n Min. Vendors on\n Panel\n Contract Type\nI"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_8",
+      "source": "procurement_policy.pdf",
+      "text": "Frequency\n Min. Vendors on\n Panel\n Contract Type\nIT Hardware & Software\nAnnual\n3\nAnnual Rate Contract\nOffice Supplies & Consumables\nAnnual\n2\nBlanket PO\nLogistics & Courier\nSemi-annual\n3\nAnnual Rate Contract\nTravel & Accommodation\nAnnual\n2\nMaster Agreement\nFacility Management\nBiennial\n2\nMulti-year Contract\nProfessional Services\nAnnual\n4\nMSA + SOW\n\nCategory\n Review Frequency\n Min. Vendors on\n Panel\n Contract Type\nMarketing & Events\nAnnual\n3\nProject Contract\n6. CONFLICT OF INTEREST\nAll procurement"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_9",
+      "source": "procurement_policy.pdf",
+      "text": "Contract\n6. CONFLICT OF INTEREST\nAll procurement personnel and approvers must maintain the highest standards of ethical conduct. A conflict of\ninterest arises when personal, financial, or professional relationships could — or could appear to — influence\nprocurement decisions.\n   Mandatory declaration required at time of joining and annually thereafter via Form COI-01.\n   Any new conflict arising during employment must be declared within 5 business days of awareness.\n   Staff with declared co"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_10",
+      "source": "procurement_policy.pdf",
+      "text": "ness days of awareness.\n   Staff with declared conflicts must formally recuse themselves from all related procurement steps including\nevaluation, negotiation, and approval.\n   Failure to disclose is grounds for disciplinary action up to and including termination and legal proceedings.\n   Gifts from vendors above INR 1,000 in value must be declared and surrendered to HR. Below INR 1,000 is\nat employee discretion but must be logged.\n7. SUSTAINABILITY AND ETHICAL SOURCING\nACME Corporation is com"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_11",
+      "source": "procurement_policy.pdf",
+      "text": "ILITY AND ETHICAL SOURCING\nACME Corporation is committed to responsible procurement. All vendors must comply with our Supplier Code of\nConduct (SCoC). Non-compliance is grounds for immediate suspension from vendor panel.\n Sustainability Criterion\n Requirement\n Verification Method\nChild Labor\nZero tolerance — absolute prohibition\nSite audit for contracts >INR\n50L\nFair Wages\nMinimum legal wage or above for all workers\nPayroll declaration annually\nEnvironmental Compliance\nValid pollution control ce"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_12",
+      "source": "procurement_policy.pdf",
+      "text": "nvironmental Compliance\nValid pollution control certificates\nCertificate submission on\nrenewal\nData Security\nISO 27001 or equivalent for data vendors\nCertification upload to portal\nAnti-Bribery\nSigned ACME Anti-Bribery Declaration\nSigned at onboarding\nDiversity\nNon-discrimination policy in place\nPolicy document on file\n8. POLICY VIOLATIONS AND CONSEQUENCES\n Violation Type\n First Offence\n Repeat Offence\nUnauthorized purchase (below INR 1L)\nWritten warning + mandatory\ntraining\nSuspension + financi"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_13",
+      "source": "procurement_policy.pdf",
+      "text": "warning + mandatory\ntraining\nSuspension + financial liability\nUnauthorized purchase (above INR 1L)\nFormal disciplinary action\nTermination + legal action\nConflict of interest non-disclosure\nFormal disciplinary action\nTermination + legal action\nBid manipulation / collusion\nImmediate suspension + legal\nTermination + criminal referral\nDuplicate/fraudulent invoice processing\nInvestigation + financial recovery\nTermination + legal action\n\nACME Corporation Procurement Policy v3.2 | procurement@acmecorp"
+    },
+    {
+      "chunk_id": "procurement_policy.pdf_chunk_14",
+      "source": "procurement_policy.pdf",
+      "text": "ion Procurement Policy v3.2 | procurement@acmecorp.com | Internal Ext: 4400 | CONFIDENTIAL — INTERNAL USE\n ONLY"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_0",
+      "source": "vendor_onboarding.pdf",
+      "text": "ACME CORPORATION\n VENDOR ONBOARDING POLICY AND PROCEDURE\n Version 2.1 | Effective: March 1, 2024 | Department: Vendor Management\n Document ID: VND-ONB-002 | Target Completion Time: 30 Business Days\n1. OVERVIEW AND POLICY STATEMENT\nNo purchase order may be raised against a vendor who has not completed ACME's official vendor onboarding\nprocess and been assigned an active Vendor ID in the ERP system. Engaging an unapproved vendor is a direct\npolicy violation. This policy defines eligibility criteri"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_1",
+      "source": "vendor_onboarding.pdf",
+      "text": "violation. This policy defines eligibility criteria, required documentation, the step-by-step onboarding\nprocess, risk classification methodology, and ongoing performance expectations.\nFast Track Onboarding: For urgent business needs, a 10-day expedited onboarding track is\navailable for vendors with spend below INR 5,00,000. Contact vendor.management@acmecorp.com\nwith subject line 'FAST TRACK REQUEST'.\n2. VENDOR ELIGIBILITY CRITERIA\n Criterion\n Requirement\n Proof Required\nBusiness Registration\nR"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_2",
+      "source": "vendor_onboarding.pdf",
+      "text": "equirement\n Proof Required\nBusiness Registration\nRegistered legal entity (Pvt Ltd / LLP /\nPartnership / Proprietorship)\nCertificate of Incorporation /\nRegistration\nGST Registration\nValid GSTIN (for Indian vendors)\nGST Registration Certificate\nOperating History\nMinimum 2 years in business\nIncorporation date on certificate\nFinancial Stability\nNo insolvency proceedings active\nSelf-declaration + CA certificate for\n>10L\nLegal Standing\nNo active fraud / corruption proceedings\nSelf-declaration Form VC-"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_3",
+      "source": "vendor_onboarding.pdf",
+      "text": "/ corruption proceedings\nSelf-declaration Form VC-03\nLabor Compliance\nCompliance with applicable labor laws\nPF/ESIC registration where\napplicable\nMSME Status\nMSME certificate if applicable\nUdyam Registration Certificate\n3. REQUIRED DOCUMENTATION CHECKLIST\nCategory A — Mandatory for ALL Vendors\n   Company Registration Certificate / Certificate of Incorporation\n   GST Registration Certificate with valid GSTIN\n   PAN Card of the entity\n   Bank Account Details with original cancelled cheque (acc"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_4",
+      "source": "vendor_onboarding.pdf",
+      "text": "ccount Details with original cancelled cheque (account must be in entity name)\n   Signed ACME Vendor Agreement (standard template or negotiated version)\n   Signed Supplier Code of Conduct acknowledgment\n   Authorized signatory details with board resolution / authorization letter\n\n   MSME / Udyam Registration Certificate (if applicable)\nCategory B — Required for Contracts Above INR 10,00,000\n   Audited financial statements for last 2 financial years\n   ISO certification or equivalent qualit"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_5",
+      "source": "vendor_onboarding.pdf",
+      "text": "l years\n   ISO certification or equivalent quality management certification\n   Reference letters from minimum 2 existing clients (on their letterhead)\n   General liability insurance certificate (minimum INR 50,00,000 coverage)\n   Professional indemnity insurance (for service vendors)\n   Key personnel CVs for dedicated account team\n   Information security policy document (for IT/data vendors)\n4. ONBOARDING PROCESS — STEP BY STEP\n St\nep\n Activity\n Owner\n Timeline\n Output\n1\nNew Vendor Request"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_6",
+      "source": "vendor_onboarding.pdf",
+      "text": "vity\n Owner\n Timeline\n Output\n1\nNew Vendor Request (NVR) form\nsubmitted via procurement portal with\nbusiness justification\nRequesting Dept\nDay 1\nNVR ticket created\n2\nVendor receives portal access\ncredentials and document checklist via\nautomated email\nSystem / Procurement\nDay 2-3\nVendor portal\naccess\n3\nVendor uploads all required documents\nthrough secure portal\nVendor\nDay 3-10\nDocument package\n4\nDocument verification, financial review,\nlegal review, sanctions screening\nProcurement +\nFinance + Leg"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_7",
+      "source": "vendor_onboarding.pdf",
+      "text": "w, sanctions screening\nProcurement +\nFinance + Legal\nDay 10-20\nVerification report\n5\nRisk assessment and classification\n(Low / Medium / High)\nRisk & Compliance\nDay 20-25\nRisk scorecard\n6\nApproval by appropriate authority\nbased on risk tier\nPer authority matrix\nDay 25-30\nApproval record\n7\nVendor activated in ERP. Vendor ID\nissued. Requesting dept notified.\nProcurement Ops\nDay 30\nActive Vendor ID\n5. VENDOR RISK CLASSIFICATION\nAll vendors are assigned a risk tier upon onboarding. This determines ap"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_8",
+      "source": "vendor_onboarding.pdf",
+      "text": "ed a risk tier upon onboarding. This determines approval requirements, monitoring\nfrequency, and audit rights exercised by ACME.\n Risk\n Tier\n Criteria\n Approval Required\n Review\nFrequency\n Audit Rights\nLOW\nSpend <INR 10L/year, non-critical,\nestablished vendor\nProcurement Manager\nAnnual\nDocument\nreview\nMEDIU\nM\nSpend INR 10L-1Cr/year OR critical\ncategory\nDirector of Procurement\nSemi-annual\nOn-site audit\noption\n\nRisk\n Tier\n Criteria\n Approval Required\n Review\nFrequency\n Audit Rights\nHIGH\nSpend >INR"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_9",
+      "source": "vendor_onboarding.pdf",
+      "text": "ed\n Review\nFrequency\n Audit Rights\nHIGH\nSpend >INR 1Cr/year OR\nsole-source OR data access\nVP Procurement + Legal\nQuarterly\nMandatory\nannual audit\n6. VENDOR PERFORMANCE MONITORING\nAll active vendors are evaluated on four core KPIs measured quarterly. Scores are available to vendors via the\nportal.\n KPI\n Measurement\n Target\n Below Threshold Action\nOn-time Delivery Rate\n% orders delivered on/before\ncommitted date\n>= 95%\nFormal notice issued\nQuality Compliance Rate\n% deliveries accepted without reje"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_10",
+      "source": "vendor_onboarding.pdf",
+      "text": "Compliance Rate\n% deliveries accepted without rejection\n>= 98%\nQuality review meeting\nInvoice Accuracy Rate\n% invoices without discrepancies\n>= 99%\nFinance escalation\nEscalation Resolution\n% escalations resolved within 48 hours\n>= 90%\nPerformance improvement\nplan\n■ IMPORTANT: Vendors scoring below threshold for 2 consecutive quarters are placed on Probation. 3\nconsecutive quarters triggers automatic suspension from preferred vendor panel.\n7. VENDOR OFFBOARDING\n Reason for Offboarding\n Notice Per"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_11",
+      "source": "vendor_onboarding.pdf",
+      "text": "OR OFFBOARDING\n Reason for Offboarding\n Notice Period\n Outstanding POs\n Data Return\nContract expiry (planned)\n30 days written\nnotice\nComplete per terms\nPer contract clause\nPerformance failure\n30 days + PIP failure\nMay be cancelled\nImmediate return\nPolicy / compliance violation\nImmediate\nsuspension\nReviewed case by\ncase\nImmediate return\nFraud / misconduct\nNo notice —\nimmediate\nCancelled\nimmediately\nForensic retention\nBusiness restructuring\n60 days written\nnotice\nTransition plan\nrequired\nPer agree"
+    },
+    {
+      "chunk_id": "vendor_onboarding.pdf_chunk_12",
+      "source": "vendor_onboarding.pdf",
+      "text": "written\nnotice\nTransition plan\nrequired\nPer agreement\nACME Vendor Onboarding Policy v2.1 | vendor.management@acmecorp.com | Ext: 4420 | CONFIDENTIAL — INTERNAL USE ONLY"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_0",
+      "source": "payment_terms.txt",
+      "text": "ACME CORPORATION — PAYMENT TERMS AND CONDITIONS POLICY\nVersion 3.1 | Effective: January 1, 2024 | Document ID: FIN-PAY-005\nDepartment: Finance — Treasury and Accounts Payable\nAll payments: treasury@acmecorp.com | Finance Helpdesk Ext: 4460\n============================================================\n\n1. OVERVIEW\n\nDefines ACME's standard and special payment terms for all vendor transactions. Covers standard terms by vendor category, advance payment conditions, payment modes, fraud prevention, and"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_1",
+      "source": "payment_terms.txt",
+      "text": "t conditions, payment modes, fraud prevention, and late payment consequences. All vendor contracts must reference this policy unless specific terms are negotiated.\n\nMSME PRIORITY: All payments to MSME-registered vendors are prioritized and processed within 15 days regardless of invoice value, as per MSMED Act 2006.\n\n2. STANDARD PAYMENT TERMS BY VENDOR CATEGORY\n\nLarge Enterprise (turnover above INR 250 Cr): Net 45 days. Early pay: 1.5% for Net 15. No rush option.\nMid-size (turnover INR 10-250 Cr)"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_2",
+      "source": "payment_terms.txt",
+      "text": "No rush option.\nMid-size (turnover INR 10-250 Cr): Net 30 days. Early pay: 2% for Net 10. Rush: VP Finance approval.\nSmall Business / MSME (turnover below INR 10 Cr): Net 15 days (statutory). No early pay discount required.\nInternational Vendor (foreign entity): Net 45 days. Early pay per contract. FEMA compliance required.\nFreelancer / Consultant: Net 15 days post work sign-off. TDS deduction mandatory.\nGovernment / PSU: Per tender terms. Statutory terms apply.\nStartup (below 2 years old): Net"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_3",
+      "source": "payment_terms.txt",
+      "text": "tory terms apply.\nStartup (below 2 years old): Net 20 days. Early pay: 2% for Net 7. Rush: Finance Controller approval.\n\n3. ADVANCE PAYMENT POLICY\n\nUp to 10%: Director of Procurement approval. No bank guarantee. Reconciliation within 3 months. Permitted: New vendors, small pilots.\n11% to 20%: VP Procurement approval. Bank guarantee of equivalent value required. Reconciliation within 6 months. Permitted: Imported goods, custom manufacturing.\n21% to 30%: CFO approval. Bank guarantee of 110% of adv"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_4",
+      "source": "payment_terms.txt",
+      "text": "o 30%: CFO approval. Bank guarantee of 110% of advance. Reconciliation within 6 months. Strategic projects only.\nAbove 30%: CFO + CEO approval. Bank guarantee of 120% of advance. Reconciliation per contract milestone. Exceptional — Board awareness required.\n\nAdvance payments PROHIBITED for vendors with: (a) outstanding disputed invoices, (b) active debit notes above INR 1,00,000, or (c) vendor on watchlist.\n\n4. PAYMENT MODES AND PROCESSING\n\nNEFT/RTGS: Standard domestic payments, no upper limit,"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_5",
+      "source": "payment_terms.txt",
+      "text": "RTGS: Standard domestic payments, no upper limit, min INR 10,000 for RTGS. Processed Tuesday and Friday batch.\nIMPS: Urgent domestic payments up to INR 2,00,000. Same day. Requires Finance Controller approval.\nCheque (dual signatory): Parties without e-transfer capability. Weekly Wednesday run. Finance Controller approval above INR 1L.\nSWIFT Wire Transfer: All international payments. Within 2 business days of approval. FEMA documents for above USD 25,000.\nVirtual Payment Card: Low-value recurrin"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_6",
+      "source": "payment_terms.txt",
+      "text": "D 25,000.\nVirtual Payment Card: Low-value recurring purchases via approved channels, below INR 5,000 per transaction. Real-time. Pre-approved only.\nUPI/IMPS Instant: MSME emergency payments only, up to INR 5,00,000. Real-time. Finance Manager approval.\n\n5. LATE PAYMENT CONSEQUENCES\n\nMSME Vendor: Payment deadline 15 days. Late interest: 3x RBI bank rate per MSMED Act 2006. Reporting: CFO monthly + MCA MSME Form 1 half-yearly.\nOther domestic vendors: Per contract terms. Late interest: 1-1.5% per m"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_7",
+      "source": "payment_terms.txt",
+      "text": "s: Per contract terms. Late interest: 1-1.5% per month as specified in contract.\nInternational vendors: Per contract terms. Late interest: LIBOR + 2% typically.\n\n6. PAYMENT FRAUD PREVENTION CONTROLS\n\n- Bank account change requests: Mandatory phone verification to registered number BEFORE ERP update. Never based on email alone.\n- No payment to accounts not in verified vendor master. Zero exceptions.\n- Urgent email-only payment requests (no PO, no GRN): Verbal verification by Procurement Manager r"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_8",
+      "source": "payment_terms.txt",
+      "text": "GRN): Verbal verification by Procurement Manager required before any action.\n- Payments above INR 25,00,000: Four-eyes principle — two Finance team members must independently verify.\n- Vendor impersonation suspected: Freeze payment immediately. Notify Finance Controller + IT Security within 1 hour.\n- Automated notification to approving manager for all payment releases above INR 1,00,000.\n- Monthly vendor ledger reconciliation mandatory. Items above INR 1L outstanding over 60 days must be escalat"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_9",
+      "source": "payment_terms.txt",
+      "text": "ve INR 1L outstanding over 60 days must be escalated to Finance Controller.\n\n7. PAYMENT HOLDS\n\nActive invoice dispute: Hold by AP Manager. Vendor notified in 5 days. Released by Finance Controller post-resolution.\nBreach of contract: Hold by Procurement Director. Vendor notified in 5 days. Released by Procurement Director + Legal.\nQuality rejection under investigation: Hold by Operations Director. Vendor notified in 3 days. Released by Quality Head sign-off.\nOutstanding unacknowledged debit note"
+    },
+    {
+      "chunk_id": "payment_terms.txt_chunk_10",
+      "source": "payment_terms.txt",
+      "text": "ad sign-off.\nOutstanding unacknowledged debit note: Hold by Finance Controller. Released by Finance Controller.\nRegulatory/compliance flag: Hold by Legal/Compliance. Immediate notification. Released by General Counsel + CFO.\nFraud investigation: Hold by CFO. Legal permissible notification. Released by CFO + Legal + Board if above INR 1 Cr.\n\nContact: treasury@acmecorp.com | Finance Helpdesk Ext: 4460"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_0",
+      "source": "procurement_policy.txt",
+      "text": "ACME CORPORATION — PROCUREMENT POLICY DOCUMENT\nVersion 3.2 | Effective: January 1, 2024 | Document ID: PROC-POL-001\nApproved by: Chief Procurement Officer | Next Review: January 2025\nClassification: Internal Use Only\n============================================================\n\n1. PURPOSE AND SCOPE\n\nThis Procurement Policy establishes the comprehensive framework for acquiring goods and services across all ACME Corporation entities. It is binding on all employees, contractors, departments, and su"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_1",
+      "source": "procurement_policy.txt",
+      "text": "on all employees, contractors, departments, and subsidiaries involved in any purchasing activity. The policy ensures transparency, cost efficiency, regulatory compliance, and ethical conduct. This policy supersedes all previous procurement guidelines.\n\n2. PROCUREMENT AUTHORITY LEVELS\n\nLevel 1 — Department Manager: Up to INR 50,000 | SLA: 1 Business Day\nLevel 2 — Senior Manager / Director: INR 50,001 to INR 2,00,000 | SLA: 2 Business Days\nLevel 3 — VP / Business Unit Head: INR 2,00,001 to INR 10,"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_2",
+      "source": "procurement_policy.txt",
+      "text": "— VP / Business Unit Head: INR 2,00,001 to INR 10,00,000 | SLA: 3 Business Days\nLevel 4 — Chief Financial Officer: INR 10,00,001 to INR 50,00,000 | SLA: 5 Business Days\nLevel 5 — CEO + Board Approval: Above INR 50,00,000 | SLA: 7 Business Days\n\nNo individual may approve their own purchase requests. Delegation beyond one level is prohibited.\n\n3. COMPETITIVE BIDDING REQUIREMENTS\n\nBelow INR 50,000: Single quote with documented justification acceptable.\nINR 50,000 to INR 5,00,000: Minimum 3 competit"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_3",
+      "source": "procurement_policy.txt",
+      "text": "le.\nINR 50,000 to INR 5,00,000: Minimum 3 competitive sealed quotes required.\nAbove INR 5,00,000: Formal Request for Proposal (RFP) process is mandatory.\nSole-source: Written sole-source justification memo required regardless of value.\n\nBid opening must be conducted in presence of minimum 2 authorized representatives from Procurement and Finance. All bids must be documented via Form BID-04. Late bids are not accepted under any circumstances.\n\n4. EMERGENCY PURCHASES\n\nEmergency purchases are unpla"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_4",
+      "source": "procurement_policy.txt",
+      "text": "EMERGENCY PURCHASES\n\nEmergency purchases are unplanned acquisitions required to prevent operational disruption, safety hazards, or regulatory non-compliance.\n\nUp to INR 50,000: Department Head approval. Form EP-07 Part A within 24 hours.\nINR 50,001 to INR 1,00,000: Director of Operations. Form EP-07 Part B within 24 hours. Review within 3 days.\nAbove INR 1,00,000: VP + CFO approval. Form EP-07 Part C. Formal review within 5 business days.\n\nWARNING: Three or more emergency purchases from same cat"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_5",
+      "source": "procurement_policy.txt",
+      "text": "G: Three or more emergency purchases from same category in one quarter automatically triggers a procurement process audit.\n\n5. PREFERRED VENDOR PROGRAM\n\nACME maintains a curated list of pre-approved preferred vendors. Using preferred vendors is mandatory unless a written waiver is approved by the Director of Procurement. Vendor panel is reviewed annually.\n\nCategories: IT Hardware & Software (min 3 vendors, Annual Rate Contract), Office Supplies (min 2 vendors, Blanket PO), Logistics & Courier (m"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_6",
+      "source": "procurement_policy.txt",
+      "text": "min 2 vendors, Blanket PO), Logistics & Courier (min 3 vendors, ARC), Travel & Accommodation (min 2 vendors, Master Agreement), Facility Management (min 2 vendors, Multi-year Contract), Professional Services (min 4 vendors, MSA + SOW), Marketing & Events (min 3 vendors, Project Contract).\n\n6. CONFLICT OF INTEREST\n\nAll procurement personnel must declare conflicts at onboarding and annually via Form COI-01. New conflicts must be declared within 5 business days. Staff with conflicts must formally r"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_7",
+      "source": "procurement_policy.txt",
+      "text": "usiness days. Staff with conflicts must formally recuse from related procurement. Gifts above INR 1,000 must be declared and surrendered to HR. Failure to disclose is grounds for termination and legal action.\n\n7. SUSTAINABILITY AND ETHICAL SOURCING\n\nVendor requirements: Zero child labor (site audit for contracts above INR 50L), fair wages (payroll declaration annually), environmental compliance (pollution control certificates), data security (ISO 27001 for data vendors), anti-bribery declaration"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_8",
+      "source": "procurement_policy.txt",
+      "text": "27001 for data vendors), anti-bribery declaration (signed at onboarding), non-discrimination policy on file.\n\n8. POLICY VIOLATIONS AND CONSEQUENCES\n\nUnauthorized purchase below INR 1L: Written warning + mandatory training. Repeat: Suspension + financial liability.\nUnauthorized purchase above INR 1L: Formal disciplinary action. Repeat: Termination + legal action.\nConflict of interest non-disclosure: Formal disciplinary action. Repeat: Termination + legal action.\nBid manipulation / collusion: Imm"
+    },
+    {
+      "chunk_id": "procurement_policy.txt_chunk_9",
+      "source": "procurement_policy.txt",
+      "text": "+ legal action.\nBid manipulation / collusion: Immediate suspension + legal referral. Repeat: Termination + criminal referral.\nDuplicate/fraudulent invoice: Investigation + financial recovery. Repeat: Termination + legal action.\n\nContact: procurement@acmecorp.com | Internal Ext: 4400"
+    }
+  ]
+}
